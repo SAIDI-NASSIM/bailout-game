@@ -1,0 +1,19 @@
+# Backend
+backend/tmp/
+backend/*.exe
+backend/*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Database
+*.sql~
+mysql-data/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
